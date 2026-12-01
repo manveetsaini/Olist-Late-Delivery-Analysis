@@ -28,6 +28,6 @@ Do late deliveries hurt customer reviews, and where do the delays come from? Thi
 - SQL (SQLite) for data cleaning, joins, and views
 - Python (pandas, matplotlib, scipy) for analysis, charts, and the significance test
 
-# Files
+## Files
 - olist_analysis.sql: SQL queries
 - olist_analysis.ipynb: Python analysis and charts
