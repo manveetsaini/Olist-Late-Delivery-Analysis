@@ -1,10 +1,18 @@
 # Olist-Late-Delivery-Analysis
 
-Do late deliveries hurt customer reviews, and where do the delays come from? This project analyzes orders from Olist, a Brazilian e-commerce marketplace, using SQL and Python.
+## Introduction
+
+This project analyzes how delivery performance affects customer satisfaction, specifically customer review scores, on Olist, a Brazilian e-commerce marketplace. It focuses on the following key questions:
+1. Do late deliveries lead to lower review scores, and is the difference statistically significant?
+2. Does satisfaction keep dropping as lateness increases?
+3. Which stage of delivery (approval, handling, or carrier transit) drives late orders?
+4. Which states have the highest late rates, and why?
+5. Is lateness concentrated among a few problem sellers, or is it widespread?
+
 
 ## Key Findings
 
-- **Late deliveries hurt reviews badly.** Late orders average 2.27 stars vs 4.29 for on-time orders. A t-test confirms the gap is not due to chance (p < 0.001).
+- **Late deliveries receive much lower reviews.** Late orders average 2.27 stars vs 4.29 for on-time orders. A t-test confirms the gap is not due to chance (p < 0.001).
 - **The more late the order, the worse the score.** Average rating drops from 4.29 (on time) to 3.29 (1-3 days late), 2.10 (4-7 days), and about 1.7 (8+ days).
 - **Transit is the main source of delay.** Late orders spend about 27.9 days in transit (carrier to customer) vs 8.0 for on-time orders. The time it takes for approval and handling differ much less.
 - **RJ and BA have the worst late rates among large states (3000+ orders).** About 12% of orders are late in both, vs 4.5% in SP. Transit takes about 12 days in RJ and 16 days in BA, vs 5.6 in SP.
@@ -13,9 +21,9 @@ Do late deliveries hurt customer reviews, and where do the delays come from? Thi
 
 ## Recommendations
 
-- Focus on improving transit times, especially for RJ and BA customers.
-- Consider stocking inventory closer to customers in high-delay states to reduce cross-state shipping.
-- Use broad seller standards and carrier improvements rather than only targeting the worst sellers.
+- Move inventory closer to RJ and BA, and any other long distance routes.
+- Set more realistic delivery estimates for long distance states.
+- Send a delay notice and coupon before an order goes late.
 
 ## Limitations
 
